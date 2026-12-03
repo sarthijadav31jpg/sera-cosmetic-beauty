@@ -1,0 +1,429 @@
+
+/* ==========================================
+   SERA BEAUTY - MOBILE RESPONSIVE
+   ========================================== */
+
+@media screen and (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        overflow-x: hidden;
+    }
+
+    img {
+        max-width: 100%;
+    }
+
+    /* HEADINGS */
+
+    h1 {
+        font-size: 26px !important;
+        margin: 18px 10px !important;
+    }
+
+    h2 {
+        font-size: 21px !important;
+    }
+
+    h3 {
+        font-size: 17px !important;
+    }
+
+    p {
+        overflow-wrap: break-word;
+    }
+
+    /* HEADER */
+
+    .header {
+        width: 100% !important;
+        padding: 12px 8px !important;
+    }
+
+    .header h1 {
+        font-size: 24px !important;
+        letter-spacing: 2px !important;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+        width: 100% !important;
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        padding: 8px 5px !important;
+    }
+
+    .navbar a {
+        font-size: 12px !important;
+        padding: 8px !important;
+        margin: 0 !important;
+    }
+
+    /* HERO */
+
+    .hero {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 25px 10px !important;
+    }
+
+    .hero-content {
+        width: 100% !important;
+        padding: 15px 10px !important;
+    }
+
+    .hero h1 {
+        font-size: 26px !important;
+    }
+
+    .hero p {
+        font-size: 14px !important;
+    }
+
+    /* HOME CATEGORIES */
+
+    .categories {
+        width: 100% !important;
+        padding: 20px 8px !important;
+    }
+
+    .cards {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        padding: 10px !important;
+        margin: 0 auto !important;
+    }
+
+    .cards .card {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 10px !important;
+    }
+
+    .cards .card img {
+        width: 100% !important;
+        height: 150px !important;
+        object-fit: contain !important;
+    }
+
+    /* THIRD CARD CENTER */
+
+    .cards .card:nth-child(3) {
+        grid-column: 1 / 3 !important;
+        width: 60% !important;
+        max-width: 250px !important;
+        justify-self: center !important;
+    }
+
+    /* MAKEUP CATEGORIES */
+
+    .makeup-categories {
+        width: 100% !important;
+        padding: 10px !important;
+    }
+
+    .makeup-categories .cards {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    .makeup-categories .cards .card {
+        width: 100% !important;
+        margin: 0 !important;
+    }
+
+    .makeup-categories .cards .card:nth-child(3) {
+        grid-column: 1 / 3 !important;
+        width: 60% !important;
+        max-width: 250px !important;
+        justify-self: center !important;
+    }
+
+    /* PRODUCTS */
+
+    .products {
+        width: 100% !important;
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px !important;
+        padding: 10px !important;
+        margin: 0 auto !important;
+    }
+
+    .products .card {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 8px !important;
+    }
+
+    .products .card img {
+        width: 100% !important;
+        height: 145px !important;
+        object-fit: contain !important;
+    }
+
+    .products .card h2,
+    .products .card h3 {
+        font-size: 15px !important;
+        line-height: 1.3 !important;
+    }
+
+    .products .card p {
+        font-size: 13px !important;
+    }
+
+    .products .card button {
+        font-size: 12px !important;
+        padding: 8px !important;
+        max-width: 100% !important;
+    }
+
+    /* SINGLE PRODUCT */
+
+    .product {
+        width: 95% !important;
+        max-width: 400px !important;
+        margin: 20px auto !important;
+        padding: 10px !important;
+    }
+
+    .product img {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: contain !important;
+    }
+
+    /* LIPSTICK SHADES */
+
+    .shade-buttons {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 8px !important;
+        padding: 10px !important;
+    }
+
+    .shade-buttons button {
+        padding: 8px 12px !important;
+        font-size: 13px !important;
+    }
+
+    /* LIPSTICK NAVIGATION */
+
+    .single-product {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 5px !important;
+        padding: 5px !important;
+    }
+
+    .single-product > button {
+        flex-shrink: 0 !important;
+        width: 35px !important;
+        height: 40px !important;
+    }
+
+    #product-details {
+        flex: 1 !important;
+        min-width: 0 !important;
+        max-width: 400px !important;
+        margin: 0 !important;
+        padding: 8px !important;
+    }
+
+    #product-details img {
+        width: 100% !important;
+        height: 210px !important;
+        object-fit: contain !important;
+    }
+
+    /* BUTTONS */
+
+    button,
+    .btn,
+    .back-home {
+        max-width: 100% !important;
+        font-size: 13px !important;
+    }
+
+    .back-home {
+        display: inline-block !important;
+        margin: 10px auto !important;
+        padding: 9px 14px !important;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+        width: 100% !important;
+        padding: 20px 10px !important;
+    }
+
+    .contact-container {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        gap: 15px !important;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100% !important;
+        max-width: 450px !important;
+        padding: 15px !important;
+    }
+
+    /* PAGE TITLE */
+
+    .page-title {
+        width: 100% !important;
+        padding: 20px 10px !important;
+    }
+
+    /* SLIDER */
+
+    .beauty-slider {
+        width: 100% !important;
+        height: 230px !important;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        width: 100% !important;
+        padding: 20px 10px !important;
+        font-size: 13px !important;
+    }
+}
+
+
+/* ==========================================
+   SMALL MOBILE - 380px
+   ========================================== */
+
+@media screen and (max-width: 380px) {
+
+    h1 {
+        font-size: 23px !important;
+    }
+
+    h2 {
+        font-size: 19px !important;
+    }
+
+    .cards,
+    .products {
+        gap: 8px !important;
+        padding: 8px !important;
+    }
+
+    .cards .card,
+    .products .card {
+        padding: 6px !important;
+    }
+
+    .cards .card img,
+    .products .card img {
+        height: 120px !important;
+    }
+
+    .products .card h3 {
+        font-size: 13px !important;
+    }
+
+    .products .card p {
+        font-size: 12px !important;
+    }
+
+    .products .card button {
+        font-size: 11px !important;
+        padding: 6px !important;
+    }
+
+    .navbar a {
+        font-size: 11px !important;
+        padding: 6px !important;
+    }
+
+    .single-product {
+        gap: 3px !important;
+    }
+
+    .single-product > button {
+        width: 30px !important;
+        height: 35px !important;
+    }
+
+    #product-details {
+        padding: 5px !important;
+    }
+
+    #product-details img {
+        height: 180px !important;
+    }
+
+    .shade-buttons {
+        gap: 5px !important;
+    }
+
+    .shade-buttons button {
+        padding: 7px 9px !important;
+        font-size: 12px !important;
+    }
+}
+
+
+/* ==========================================
+   VERY SMALL MOBILE - 320px
+   ========================================== */
+
+@media screen and (max-width: 320px) {
+
+    .cards .card,
+    .products .card {
+        padding: 5px !important;
+    }
+
+    .cards .card img,
+    .products .card img {
+        height: 100px !important;
+    }
+
+    .navbar a {
+        font-size: 10px !important;
+        padding: 5px !important;
+    }
+}
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+.navbar {
+    position: fixed;
+    top: 130px;
+    left: 0;
+    width: 100%;
+    z-index: 9998;
+}
+

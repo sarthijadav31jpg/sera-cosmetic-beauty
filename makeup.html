@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Makeup - SERA BEAUTY</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/responsive.css">
+
+    <style>
+        .makeup-categories {
+            padding: 50px 20px !important;
+            background: linear-gradient(
+                135deg,
+                #EAF4FF 0%,
+                #F8FCFF 50%,
+                #DCEEFF 100%
+            ) !important;
+            border-radius: 25px;
+            margin: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .makeup-categories::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            top: -100px;
+            right: -80px;
+            background: radial-gradient(
+                circle,
+                rgba(167, 201, 232, 0.35),
+                transparent 70%
+            );
+            pointer-events: none;
+        }
+
+        .makeup-categories .cards {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .makeup-categories .card {
+            width: 280px !important;
+            min-height: 380px !important;
+            padding: 22px !important;
+            margin: 0 !important;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            overflow: hidden;
+            background: rgba(255, 255, 255, 0.85) !important;
+            border: 1px solid #D5E7F5 !important;
+            border-radius: 22px !important;
+            box-shadow: 0 8px 25px rgba(82, 125, 165, 0.12) !important;
+            transition: all 0.35s ease !important;
+        }
+
+        .makeup-categories .card:hover {
+            transform: translateY(-10px) !important;
+            background: #F8FCFF !important;
+            border-color: #A7C9E8 !important;
+            box-shadow:
+                0 15px 35px rgba(82, 125, 165, 0.22),
+                0 0 18px rgba(167, 201, 232, 0.20) !important;
+        }
+
+        .makeup-categories .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(
+                120deg,
+                transparent,
+                rgba(255, 255, 255, 0.65),
+                transparent
+            );
+            transform: skewX(-25deg);
+            transition: left 0.7s ease;
+            pointer-events: none;
+        }
+
+        .makeup-categories .card:hover::before {
+            left: 150%;
+        }
+
+        .makeup-categories .card img {
+            width: 100% !important;
+            height: 220px !important;
+            object-fit: contain !important;
+            border-radius: 15px !important;
+            transition: transform 0.35s ease !important;
+        }
+
+        .makeup-categories .card:hover img {
+            transform: scale(1.04);
+        }
+
+        .makeup-categories .card h2 {
+            color: #527DA5 !important;
+            margin: 12px 0 !important;
+        }
+
+        .makeup-categories .card a {
+            display: inline-block;
+            margin-top: 10px !important;
+            padding: 10px 24px !important;
+            color: white !important;
+            background: linear-gradient(135deg, #789BBF, #527DA5) !important;
+            border-radius: 25px !important;
+            text-decoration: none !important;
+            box-shadow: 0 4px 12px rgba(82, 125, 165, 0.18);
+            transition: all 0.3s ease !important;
+        }
+
+        .makeup-categories .card a:hover {
+            background: #365B7D !important;
+            transform: translateY(-3px);
+            box-shadow: 0 7px 18px rgba(82, 125, 165, 0.28);
+        }
+
+        @media screen and (max-width: 768px) {
+            .makeup-categories {
+                width: 100% !important;
+                margin: 10px 0 !important;
+                padding: 20px 10px !important;
+                border-radius: 15px !important;
+            }
+
+            .makeup-categories .cards {
+                display: grid !important;
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+                gap: 12px !important;
+                width: 100% !important;
+                padding: 5px !important;
+            }
+
+            .makeup-categories .card {
+                width: 100% !important;
+                min-width: 0 !important;
+                max-width: 100% !important;
+                min-height: 250px !important;
+                padding: 10px !important;
+                margin: 0 !important;
+            }
+
+            .makeup-categories .card img {
+                width: 100% !important;
+                height: 140px !important;
+                object-fit: contain !important;
+            }
+
+            .makeup-categories .card h2 {
+                font-size: 17px !important;
+                margin: 8px 0 !important;
+            }
+
+            .makeup-categories .card a {
+                padding: 8px 15px !important;
+                font-size: 13px !important;
+            }
+
+            .makeup-categories .card:nth-child(3) {
+                grid-column: 1 / -1;
+                width: 50% !important;
+                justify-self: center;
+            }
+        }
+
+        @media screen and (max-width: 380px) {
+            .makeup-categories .cards {
+                gap: 8px !important;
+                padding: 3px !important;
+            }
+
+            .makeup-categories .card {
+                padding: 7px !important;
+                min-height: 220px !important;
+            }
+
+            .makeup-categories .card img {
+                height: 115px !important;
+            }
+
+            .makeup-categories .card h2 {
+                font-size: 15px !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header"></div>
+    <div id="navbar"></div>
+
+    <div class="page-title">
+        <h1>Makeup Collection</h1>
+        <p>Find your perfect makeup essentials.</p>
+    </div>
+
+    <section class="categories makeup-categories">
+        <div class="cards">
+
+            <div class="card">
+                <img src="../image/lipstic.jpg" alt="Lipstick">
+                <h2>Lipstick</h2>
+                <a href="Pages/lipstick.html">Explore</a>
+            </div>
+
+            <div class="card">
+                <img src="../image/foundation.jpg" alt="Foundation">
+                <h2>Foundation</h2>
+                <a href="Pages/foundation.html">Explore</a>
+            </div>
+
+            <div class="card">
+                <img src="../image/eyemakeup.jpg" alt="Eye Makeup">
+                <h2>Eye Makeup</h2>
+                <a href="Pages/eyemakeup.html">Explore</a>
+            </div>
+
+        </div>
+    </section>
+
+    <center>
+        <a href="../index.html" class="btn">Back home</a>
+    </center>
+
+    <script src="../js/script.js"></script>
+
+</body>
+</html>
