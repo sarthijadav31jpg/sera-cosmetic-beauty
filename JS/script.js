@@ -5,9 +5,11 @@
 
 // LOAD WEBSITE COMPONENTS
 
+const websiteRoot = new URL("../", document.currentScript.src);
+
 function loadComponent(file, elementId) {
 
-    fetch(file)
+    fetch(new URL(file, websiteRoot))
         .then(response => {
 
             if (!response.ok) {
@@ -22,6 +24,12 @@ function loadComponent(file, elementId) {
 
             if (element) {
                 element.innerHTML = data;
+
+                if (elementId === "navbar") {
+                    element.querySelectorAll('a[href^="/"]').forEach(link => {
+                        link.href = new URL(link.getAttribute("href").slice(1), websiteRoot);
+                    });
+                }
             } else {
                 console.error("Element not found: " + elementId);
             }
@@ -37,11 +45,11 @@ function loadComponent(file, elementId) {
 
 function loadWebsiteComponents() {
 
-    loadComponent("/components/header.html", "header");
+    loadComponent("components/header.html", "header");
 
-    loadComponent("/components/navbar.html", "navbar");
+    loadComponent("components/navbar.html", "navbar");
 
-    loadComponent("/components/footer.html", "footer");
+    loadComponent("components/footer.html", "footer");
 
 }
 
