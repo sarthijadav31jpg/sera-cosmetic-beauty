@@ -7,7 +7,41 @@
 
 const websiteRoot = new URL("../", document.currentScript.src);
 
+const componentFallbacks = {
+    header: `
+        <header class="header">
+            <h1>SERA BEAUTY</h1>
+            <p>Your Beauty, Our Passion</p>
+            <p>~By Sarthi Jadhav</p>
+        </header>
+    `,
+    navbar: `
+        <nav class="navbar">
+            <a href="${new URL("index.html", websiteRoot).href}">Home</a>
+            <a href="${new URL("Pages/products.html", websiteRoot).href}">Beauty Products</a>
+            <a href="${new URL("makeup.html", websiteRoot).href}">Makeup</a>
+            <a href="${new URL("skincare.html", websiteRoot).href}">Skincare</a>
+            <a href="${new URL("contact.html", websiteRoot).href}">Contact</a>
+        </nav>
+    `,
+    footer: `
+        <footer class="footer">
+            <h2>SERA BEAUTY</h2>
+            <p>Make every day a beautiful day.</p>
+            <p>&copy;2026 SERA BEAUTY. All Rights Reserved.</p>
+        </footer>
+    `
+};
+
 function loadComponent(file, elementId) {
+    const element = document.getElementById(elementId);
+
+    if (!element) {
+        console.error("Element not found: " + elementId);
+        return;
+    }
+
+    element.innerHTML = componentFallbacks[elementId];
 
     fetch(new URL(file, websiteRoot))
         .then(response => {
@@ -20,23 +54,17 @@ function loadComponent(file, elementId) {
         })
         .then(data => {
 
-            const element = document.getElementById(elementId);
+            element.innerHTML = data;
 
-            if (element) {
-                element.innerHTML = data;
-
-                if (elementId === "navbar") {
-                    element.querySelectorAll('a[href^="/"]').forEach(link => {
-                        link.href = new URL(link.getAttribute("href").slice(1), websiteRoot);
-                    });
-                }
-            } else {
-                console.error("Element not found: " + elementId);
+            if (elementId === "navbar") {
+                element.querySelectorAll('a[href^="/"]').forEach(link => {
+                    link.href = new URL(link.getAttribute("href").slice(1), websiteRoot);
+                });
             }
 
         })
         .catch(error => {
-            console.error("Component loading error:", error);
+            console.warn("Using built-in fallback for component:", file, error);
         });
 }
 
