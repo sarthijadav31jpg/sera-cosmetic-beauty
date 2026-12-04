@@ -1,0 +1,180 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #EEF7FF;
+    color: #34495E;
+}
+
+.admin-header {
+    background: #527DA5;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h1 {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+.admin-header p {
+    margin-top: 5px;
+}
+
+.view-site {
+    color: white;
+    text-decoration: none;
+    background: #34495E;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.dashboard,
+.product-form,
+.products-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.stats {
+    margin-top: 20px;
+}
+
+.stat-card {
+    background: #EEF7FF;
+    padding: 20px;
+    border-radius: 8px;
+    width: 180px;
+}
+
+.stat-card h3 {
+    font-size: 30px;
+    color: #527DA5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CCD8E2;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+button {
+    background: #527DA5;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #34495E;
+}
+
+.cancel-btn {
+    background: #777;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-card {
+    border: 1px solid #DCE6EF;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.product-card h3 {
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    margin-bottom: 8px;
+}
+
+.product-card .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.product-card .actions button {
+    flex: 1;
+}
+
+.delete-btn {
+    background: #B94A48;
+}
+
+@media (max-width: 700px) {
+    .admin-header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .dashboard,
+    .product-form,
+    .products-section {
+        padding: 18px;
+    }
+}

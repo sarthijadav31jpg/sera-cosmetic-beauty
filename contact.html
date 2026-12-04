@@ -28,12 +28,12 @@
 
                 <div class="contact-item">
                     <h3>📧 Email</h3>
-                    <p>serabeauty@example.com</p>
+                    <p>Send your inquiry using the form.</p>
                 </div>
 
                 <div class="contact-item">
                     <h3>📞 Phone</h3>
-                    <p>+91 XXXXX XXXXX</p>
+                    <p><a id="contact-phone" href="https://wa.me/919510137201">+91 95101 37201</a></p>
                 </div>
 
                 <div class="contact-item">
@@ -54,12 +54,27 @@
             <div class="contact-form">
                 <h2>Send Us a Message 💌</h2>
 
-                <form onsubmit="sendMessage(event)">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <input type="text" placeholder="Subject" required>
-                    <textarea placeholder="Write your message here..." required></textarea>
-                    <button type="submit">Send Message ✨</button>
+                <form id="inquiry-form">
+                    <label for="inquiry-name">Your Name</label>
+                    <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+
+                    <label for="inquiry-email">Your Email</label>
+                    <input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+
+                    <label for="inquiry-phone">Contact Number</label>
+                    <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="20" required>
+
+                    <label for="inquiry-subject">Subject</label>
+                    <input id="inquiry-subject" name="subject" type="text" maxlength="150" required>
+
+                    <label for="inquiry-message">Message</label>
+                    <textarea id="inquiry-message" name="message" maxlength="5000" required></textarea>
+
+                    <p id="inquiry-status" role="status" aria-live="polite"></p>
+                    <button id="send-inquiry" type="submit">Send Inquiry by Email ✨</button>
+                    <a id="whatsapp-inquiry" class="whatsapp-button" href="https://wa.me/919510137201">
+                        Continue on WhatsApp
+                    </a>
                 </form>
             </div>
 
@@ -69,30 +84,7 @@
     <div id="footer"></div>
 
     <script src="JS/script.js"></script>
-
-    <script>
-        function sendMessage(event) {
-            event.preventDefault();
-
-            let name = document.querySelector('input[placeholder="Your Name"]').value;
-            let email = document.querySelector('input[placeholder="Your Email"]').value;
-            let subject = document.querySelector('input[placeholder="Subject"]').value;
-            let message = document.querySelector('textarea').value;
-
-            let number = "919510137201";
-
-            let text = "Hello SERA BEAUTY! 💙\n\n" +
-                       "Name: " + name + "\n" +
-                       "Email: " + email + "\n" +
-                       "Subject: " + subject + "\n" +
-                       "Message: " + message;
-
-            let whatsappURL = "https://wa.me/" + number +
-                              "?text=" + encodeURIComponent(text);
-
-            window.location.href = whatsappURL;
-        }
-    </script>
+    <script src="JS/contact.js"></script>
 
 </body>
 </html>

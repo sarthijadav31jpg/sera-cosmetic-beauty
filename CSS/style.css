@@ -478,6 +478,13 @@ button:active,
     outline: none;
 }
 
+.contact-form label {
+    display: block;
+    margin-top: 10px;
+    color: #34495E;
+    font-weight: 600;
+}
+
 .contact-form input:focus,
 .contact-form textarea:focus {
     border-color: #789BBF;
@@ -492,6 +499,28 @@ button:active,
 .contact-form button {
     width: 100%;
     margin-top: 10px;
+}
+
+.contact-form .whatsapp-button {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 9px;
+    background: #25D366;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-form .whatsapp-button:hover {
+    background: #1DA851;
+}
+
+#inquiry-status {
+    min-height: 1.4em;
+    margin: 8px 0 0;
 }
 
 @media (max-width: 600px) {
